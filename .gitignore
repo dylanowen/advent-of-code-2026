@@ -15,6 +15,5 @@ out/
 
 .tools/
 .tla-states/
-day*/input.txt
 day*/Input.tla
 *_TTrace_*
